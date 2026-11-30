@@ -1,0 +1,20 @@
+LIME EXPLANATION - SEVERE FLOOD
+
+Actual class: Severe Flood
+Predicted class: Severe Flood
+
+-0.55 < num__Start Month <= 0.06: 0.0547
+num__SixthSeventh Stream Length Ratio <= -0.00: 0.0250
+cat__Soil type_Lixisols <= 0.00: 0.0243
+-0.13 < num__Mean Diurnal Range <= 1.12: 0.0201
+num__Precipitation of Coldest Quarter <= -0.43: 0.0169
+num__Seventhorder Streams Mean Length <= 0.00: -0.0165
+-0.14 < num__Temperature Annual Range <= 0.96: 0.0138
+num__Temperature Seasonality > 1.06: 0.0135
+-0.26 < num__Secondorder Streams  Mean Length <= 0.20: 0.0123
+cat__Soil type_Fluvisols <= 0.00: -0.0118
+num__Relief Ratio <= -0.65: 0.0110
+-0.12 < num__Max Temperature of Warmest Month <= 0.64: 0.0098
+num__SecondThird Stream Length Ratio > 0.07: -0.0092
+num__Catchment Relief <= -0.42: 0.0091
+0.00 < cat__Soil type_Luvisols <= 1.00: 0.0079
